@@ -2,7 +2,7 @@ local p = require("oldtale.palette")
 
 return {
 	SagaTitle = { fg = p.blue, bold = true },
-	SagaBorder = { fg = p.gray3, bg = p.bg_dark },
+	SagaBorder = { fg = p.border, bg = p.bg_dark },
 	SagaNormal = { fg = p.fg, bg = p.bg_dark },
 	SagaToggle = { fg = p.gray6 },
 	SagaBeacon = { bg = p.magenta },

@@ -19,8 +19,8 @@ return {
 	-- Editor UI elements
 	EndOfBuffer = { fg = p.bg }, -- filler lines (~) after the end of the buffer
 	ErrorMsg = { fg = p.orange }, -- error messages on the command line
-	VertSplit = { fg = p.gray3 }, -- the column separating vertically split windows
-	WinSeparator = { fg = p.gray3 }, -- the column separating vertically split windows
+	VertSplit = { fg = p.border }, -- the column separating vertically split windows
+	WinSeparator = { fg = p.border }, -- the column separating vertically split windows
 	Folded = { bg = p.gray1, fg = p.bright_cyan }, -- line used for closed folds
 	FoldColumn = { bg = p.bg, fg = p.bright_blue }, -- 'foldcolumn'
 	SignColumn = { bg = p.bg, fg = p.bright_blue }, -- column where |signs| are displayed
@@ -41,7 +41,7 @@ return {
 	Normal = { fg = p.fg, bg = p.bg }, -- normal text
 	NormalNC = { fg = p.fg, bg = p.bg_dark }, -- normal text in non-current windows
 	NormalFloat = { fg = p.fg, bg = p.bg_dark }, -- Normal text in floating windows.
-	FloatBorder = { fg = p.gray3, bg = p.bg_dark }, -- Border of floating windows.
+	FloatBorder = { fg = p.border, bg = p.bg_dark }, -- Border of floating windows.
 
 	-- Popup menu
 	Pmenu = { fg = p.fg, bg = p.gray1 }, -- Popup menu: normal item.

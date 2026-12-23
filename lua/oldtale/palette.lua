@@ -1,6 +1,7 @@
 local palette = {
 	bg_dark = "#121213",
 	bg      = "#141415",
+	border  = "#434352",
 	gray0   = "#16161a",
 	gray1   = "#1a1a1c",
 	gray2   = "#252528",
