@@ -1,7 +1,7 @@
 local p = require("oldtale.palette")
 
 return {
-	TelescopeBorder = { fg = p.gray3, bg = p.bg_dark },
+	TelescopeBorder = { fg = p.border, bg = p.bg_dark },
 	TelescopeNormal = { fg = p.fg, bg = p.bg_dark },
 
 	TelescopePreviewTitle = { fg = p.blue, bg = p.gray2, bold = true },
